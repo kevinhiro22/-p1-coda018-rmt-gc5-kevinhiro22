@@ -1,47 +1,6 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/yEmV1gr7)
-# Graded Challenge 5
-
-_Graded Challenge ini dibuat guna mengevaluasi pembelajaran pada Hacktiv8 Comprehensive Data Analytics Program khususnya pada konsep Business Knowledge dan Practical Statistics._
-
----
-
-## Assignment Instructions
-
-*Graded Challenge 5* dikerjakan dalam format **Notebook (.ipynb)**  di bawah ini:
-
-1. *Project* dinyatakan selesai dan diterima untuk dinilai jika notebook dapat dirun seluruhnya tanpa ada error (code block web scraping tidak perlu dirun ulang).
-
-2. Pada tugas Graded Challenge 5, akan diminta untuk membuat:
-   -  **Notebook (.ipynb)** yang berisikan pengambilan, pengolahan, dan analisis data. Kerjakan dengan Visual Studio Code!
-
-3. Notebook **wajib** diberikan keterangan atau pengenalan dengan menggunakan `markdown` yang berisikan Judul tugas, Nama, Batch, dan penjelasan singkat tentang program yang dibuat, fitur-fitur. Contoh:
-    ```py
-    '''
-    Graded Challenge 5
-
-    Nama  : Fahmi Iman Alfarizki
-    Batch : CODA-RMT-001
-
-    Program ini dibuat untuk melakukan automatisasi pengolahan (cleaning) data text yang berguna untuk pemodelan model analisa sentimen.
-
-    '''
-    ```
-5. Tiap cell diberikan penjelasan mengenai apa yang dilakukan/dijalankan dengan markdown.
-
-6. **WARNING**: Plagiarisme sekecil apapun dapat terdeteksi. Tugas ini akan diuji tingkat plagiarismenya dengan software khusus.
-
----
-
-## Assignment Submission
-
-- Simpan assignment pada Graded Challenge 5 ini dengan nama `P1G5_<nama-student>.ipynb` (notebook). Misal `P1G5_fahmi-iman.ipynb`(**Maksimal nama dua suku kata**).
-- Push file Assigment yang telah dibuat ke repository Github Classroom masing-masing student.
-
----
-
 ## Assignment Objectives
 
-*Graded Challenge 5* ini dibuat guna mengevaluasi konsep Business Knowledge dan Practical Statistics sebagai berikut:
+Tugas ini dibuat guna mengevaluasi konsep Business Knowledge dan Practical Statistics sebagai berikut:
 
 - Mampu membangun problem statement dengan framework SMART sebagai salah satu langkah business understanding
 - Mampu melakukan perhitungan statistik deskriptif
@@ -90,22 +49,3 @@ Dalam melakukan analisa data untuk mencapai tujuan yang diinginkan, kamu perlu m
 
 #### D. Conclusion
 Tuliskan di markdown kesimpulan dari hasil analisis dari nomor 1-4. Kesimpulan yang baik menjawab tujuan yang ingin dicapai. Kamu dibebaskan menuliskan dalam format paragraf atau poin.
-
-## Assignment Rubrics
-
-|**Key Component**|**Description**|**Points**|
-|---|---|---|
-|Business Knowledge|Siswa mampu membangun konteks bisnis dari permasalahan yang ada dan pembuat problem statement dengan metode SMART |6 pts|
-|Statistics Deskriptive|Siswa dapat menerapkan konsep statistik deskriptif pada data |8 pts|
-|Statistics Inferential|Siswa dapat menerapkan konsep statistik inferensial pada data |8 pts|
-|Insight dan Analysis|Siswa mampu mendapatkan insight dari analisa statistik dan mendapatkan kesimpulan |25 pts|
-|Readability|Semua cell di notebook terdokumentasikan dengan baik dengan Semua markdown dan heading digunakan markdown pada tiap cell ntuk secara tepat sehingga notebook rapih dan penielasan kode|4 pts|
-
-**Total: 51 pts**
-
----
-## Score Reduction
-
-Jika Student terlambat mengumpulkan dengan waktu yang ditentukan, maka Graded Challenge akan diberi poin nol.
-
---- 
